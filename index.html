@@ -11,16 +11,29 @@
 </head>
 <body class="bg-yellow-100 flex-col flex items-center justify-center">
     <div class="heading py-5 text-center">
-        <p class="text-4xl font-bold">sai's notes</p>
+        <p class="text-4xl font-bold">my notes</p>
         <p class="italic text-[18px]">all my notes segrated category wise</p>
     </div>
     <div class="h-[2px] w-[90%] bg-black/20"></div>
-    <div class="w-[80%] mt-10 h-[80vh] grid grid-cols-1 gap-5 md:grid-cols-2">
-        <div class="border-1 h-full w-full"></div>
-        <div class="border-1 h-full w-full"></div>
-        <div class="border-1 h-full w-full"></div>
-        <div class="border-1 h-full w-full"></div>
+    <div class="w-[80%] max-w-[1000px] mt-10 h-[80vh] grid grid-cols-1  gap-5 md:grid-cols-2">
+        <div class="border-1 p-2 h-full rounded-lg border-black/40 w-full">
+            <p class="text-2xl text-center">COACHING</p> 
+            <textarea id="coaching" oninput="save()" class="h-[90%] rounded-lg resize-none p-2 outline-none w-full"></textarea>
+        </div>
+        <div class="border-1 p-2 h-full rounded-lg border-black/40 w-full">
+            <p class="text-2xl text-center">SCHOOL</p> 
+            <textarea id="school" class="h-[90%] rounded-lg resize-none p-2 outline-none w-full"></textarea>
+        </div>
+        <div class="border-1 p-2 h-full rounded-lg border-black/40 w-full">
+            <p class="text-2xl text-center">HACK CLUB</p> 
+            <textarea id="hackclub" class="h-[90%] rounded-lg resize-none p-2 outline-none w-full"></textarea>
+        </div>
+        <div class="border-1 p-2 h-full rounded-lg border-black/40 w-full">
+            <p class="text-2xl text-center">OTHERS</p> 
+            <textarea id="others" class="h-[90%] rounded-lg resize-none p-2 outline-none w-full"></textarea>
+        </div>
     </div>
+    <script src="index.js"></script>
 </body>
 <style>
     * {
